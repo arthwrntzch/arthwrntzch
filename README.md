@@ -24,7 +24,7 @@
 
 - [SpringBootToDoList](https://github.com/arthwrntzch/SpringBootToDoList) — веб-приложение ToDo-лист на Spring Boot  
 - [PasswordGenerator](https://github.com/arthwrntzch/simple-password-generator-pet-project) — консольный генератор паролей на Java  
-- [TaskTracker](https://github.com/arthwrntzch/personal-task-tracker) — консольный трекер задач на Java  
+- [TaskTracker](https://github.com/arthwrntzch/Task-Manager-Java-Core) — консольный трекер задач на Java  
 
 ---
 
